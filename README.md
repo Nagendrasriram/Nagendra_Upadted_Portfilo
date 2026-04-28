@@ -6,6 +6,7 @@ Built for Nagendra Sriram, this portfolio leverages the absolute bleeding edge o
 
 ---
 
+**🔴 LIVE DEMO: [https://nagendra-portfolio-jet.vercel.app/](https://nagendra-portfolio-jet.vercel.app/)**
 ## 🌌 Core Features & The "God Mode" Engine
 
 This portfolio pushes browser limits by combining WebGL rendering with complex physics-based scrolling engines. 
