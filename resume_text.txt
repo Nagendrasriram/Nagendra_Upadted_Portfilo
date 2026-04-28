@@ -1,0 +1,84 @@
+NAGENDRA SRIRAM
++91 9490069960 ⋄ Andhra Pradesh, Guntur
+nagendra3feb@gmail.com ⋄ https://www.linkedin.com/in/nagendrasriram103/ ⋄ https://github.com/Nagendrasriram
+OBJECTIVE
+Tech savvy and passionate B.Tech CSE student from SRMIST, skilled in Java, Python, SQL, and Data Structures
+and Algorithms. Experienced in solving real-world problems, developing scalable full stack applications, and thriving
+in fast-paced, team-driven environments. Strong interest in backend development, system design, and building
+intuitive, impactful user experiences. Actively developing projects using Spring Boot, REST APIs, and modern
+frontend technologies. Known for taking initiative, being a quick learner, and bringing a strong sense of ownership
+and creativity to every project.
+EDUCA TION
+B.T ech in Computer Science and Engineering , SRM Institute of Science and Technology Aug 2023 - Present
+CGPA:9.48
+Class XII , Jupiter Junior College Aug 2020 - Aug 2022
+Percentage:94
+SKILLS
+Languages Core Java, HTML, CSS, JavaScript, Python
+Databases MySQL
+F unctional T ools Postman, GitHub
+Concepts OOPS, DSA, Operating Systems, Software Engineering
+PROJECTS
+Scalable E-Commerce Platform March 2026 - Present
+Developer
+• Technologies Used: React, Spring Boot, MySQL, REST APIs
+• Developed a scalable e-commerce platform improving product load efficiency by 20% and reducing API response
+time by 15%.
+Electricity Billing System Jul 2024 - Aug 2024
+Developer
+• Technologies Used: Java, SQL, JDBC, Swing
+• Developed a Java-based billing system integrated with MySQL for seamless data management. Implemented
+features like login authentication and query optimization, reducing response time by 25%.
+CNN for Pill Quality T esting Jul 2024 - Sep 2024
+Developer
+• Technologies Used: Python, TensorFlow, Keras, NumPy
+• Created a CNN model for defect detection in pharmaceutical pills using TensorFlow, achieving a 97% accuracy
+rate.
+F ranka Panda Robotic Arm Control Jun 2025 – Jul 2025
+Developer
+• Technologies Used: Python, Flask, WebSockets, PyBullet, ROS2
+• Engineered real-time control of the Franka Emika Panda robotic arm by streaming smartphone gyroscope data
+over WebSockets in a PyBullet simulation.
+• Applied advanced filtering techniques to reduce sensor noise and ensure smooth, precise arm movements with
+sub-100ms latency.
+EXPERIENCE
+Research Intern, Indian Institute of T echnology (IIT) Mandi Jun 2025 – Jul 2025
+Technologies: Python, Flask, WebSockets, PyBullet, ROS2
+• Developed and deployed an interactive 7-DOF robotic arm simulation using PyBullet, controlled via smartphone
+gyroscope sensors, and accelerated development by modularizing code structure, optimizing data flow, and
+implementing robust, thread-safe communication between client and server.
+• Integrated ROS2 with Turtlesim and PyBullet, enabling seamless mobile-controlled robotic simulations over a
+Wi-Fi network.
+• Implemented real-time data streaming using WebSockets to transmit gyroscope sensor values from mobile devices
+to the simulation environment.
+• Achieved high-accuracy motion control with minimal latency, significantly improving simulation responsiveness
+and precision.
+W eb Developer Intern, Atoms Digital Solution Dec 2024 – Mar 2025
+Developer
+• Collaborating with cross-functional teams to design and develop responsive web applications.
+• Enhancing user interface designs and optimizing website performance using HTML, CSS, and JavaScript.
+• Delivered timely solutions that improved client satisfaction and streamlined development processes.
+Board Member – ACM-W Mar 2024 – Present
+Developer
+• Joined ACM-W as a Technical Team Member on March 27, 2024 and was promoted to Board Member on
+September 18, 2024 recognizing exceptional contributions, leadership, and technical expertise.
+• Organized a 36-hour Hackathon attended by 75+ participants, resulting in 5 deployable prototypes and fostering
+cross-functional collaboration.
+• Guided hackathon teams in effectively presenting their projects through engaging poster designs and hands-on
+mentorship, offering coding best practices, troubleshooting support, and optimization strategies to maximize
+project impact.
+EXTRA-CURRICULAR ACTIVITIES
+• Participant in GirlScript 2024 Extended Program: Engaged in community-driven tech initiatives, improving
+coding skills and gaining exposure to open-source development and collaboration with fellow developers.
+• YouTube Channel: https://www.youtube.com/@Nagendra103
+Actively creating educational content focused on core Java concepts, programming tutorials, and internship
+opportunities for aspiring developers.
+Aims to help viewers secure internships and full-time roles by providing practical advice on coding, tech skills,
+job search techniques, and navigating the recruitment process.
+CER TIFICA TIONS
+• JavaScript Certification - 2024 (GUVI)
+• NPTEL Certification - 2024 (Java Programming)
+• HTML and CSS Certification – GUVI, 2024
+• Oracle AI Vector Search Certified Professional - Oracle University
+• Generative AI Productivity Skills – Microsoft and LinkedIn, 2024
+• Postman API Fundamentals Student Expert - 2024 (Postman Academy)
